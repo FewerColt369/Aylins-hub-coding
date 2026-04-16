@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aylin's Personal Hub 🌸🐷</title>
+    <style>
+        /* Making it pink, purple, and pretty! */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* This creates a beautiful purple-to-pink radial gradient from top left */
+            background: radial-gradient(circle at top left, #dda0dd, #ffb6c1);
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 40px;
+            min-height: 100vh;
+        }
+        h1 {
+            color: #800080; /* Deep purple */
+            font-size: 3.5em;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.4);
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            font-size: 1.3em;
+            color: #4a0e4e;
+            margin-bottom: 50px;
+            font-style: italic;
+        }
+        
+        /* Layout for the little cards */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        /* Styling the cards */
+        .card {
+            background: white;
+            border: 3px solid #ff69b4; /* Hot pink border */
+            border-radius: 20px;
+            padding: 30px 20px;
+            width: 200px;
+            text-decoration: none; /* Removes the underline from links */
+            color: #333;
+            font-weight: bold;
+            font-size: 1.3em;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        /* What happens when she hovers her mouse over a card */
+        .card:hover {
+            transform: translateY(-10px); /* Makes the card "float" up */
+            box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+            border-color: #8a2be2; /* Border changes to purple */
+        }
+        
+        .card-icon {
+            font-size: 3.5em;
+        }
+        
+        /* Bottom decorations */
+        .decorations {
+            font-size: 2.5em;
+            margin-top: 60px;
+            letter-spacing: 15px;
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .spin {
+            display: inline-block;
+            animation: spin 2s linear infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Aylin's Hub! 🌸</h1>
+    <div class="subtitle">Your personal space, made with love 🐷💜</div>
+
+    <div class="card-container">
+        <a href="https://mail.google.com/" target="_blank" class="card">
+            <span class="card-icon">✉️</span>
+            Open Gmail
+        </a>
+
+        <a href="https://www.google.com/logos/2010/pacman10-i.html" target="_blank" class="card">
+            <span class="card-icon">🕹️</span>
+            Play Pac-Man
+        </a>
+        
+        <a href="#" class="card" onclick="showRandomSmile(); return false;">
+            <span class="card-icon">💌</span>
+            Open For A Smile
+        </a>
+    </div>
+
+    <div class="decorations">
+        <span class="spin">🌸</span> 🐖 <span class="spin">🌺</span> 🐷 <span class="spin">🌷</span> 🐽 <span class="spin">🌼</span>
+    </div>
+
+    <script>
+        // A list of sweet messages for Aylin
+        const smileMessages = [
+            "You are the best! 🐷🌸💖",
+            "I love your smile so much! 💕",
+            "You make every day brighter! ☀️",
+            "Just a reminder: I love you! 💌",
+            "You're my absolute favorite person! 🌷",
+            "Oink oink! Have a wonderful day! 🐖🌺"
+        ];
+
+        function showRandomSmile() {
+            // Pick a random message from the list
+            const randomIndex = Math.floor(Math.random() * smileMessages.length);
+            // Show it in a little pop-up alert
+            alert(smileMessages[randomIndex]);
+        }
+    </script>
+</body>
+</html>
